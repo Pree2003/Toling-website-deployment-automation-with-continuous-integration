@@ -13,7 +13,7 @@ To set up the continuous integration server, an AWS EC2 instance was launched wi
 
 <img width="554" height="249" alt="image" src="https://github.com/user-attachments/assets/02a411d0-6be0-4b09-9aef-d13bcafd561f" />
 
-Next step I installed JDK 
+Next step I installed JDK  
 
 
 <img width="554" height="522" alt="image" src="https://github.com/user-attachments/assets/868ec55c-d80d-4f9e-8797-fbfdd05ae392" /> 
