@@ -1,5 +1,14 @@
-# Toling-website-deployment-automation-with-continuous-integration
-Automated deployment of a web tooling solution using Jenkins CI/CD on AWS EC2. Features Java JDK setup, Jenkins installation, security group configuration, and automated build pipelines for seamless web application deployment.
+# Toling Website Deployment Automation with Continuous Integration
+
+## Project Overview
+
+This project demonstrates the implementation of a Continuous Integration (CI) workflow using Jenkins, GitHub, and AWS EC2 to automate the transfer of files from a GitHub repository to a remote NFS server.
+
+A Jenkins Freestyle job was configured to monitor a GitHub repository through webhooks. Whenever changes were pushed to the repository, GitHub triggered Jenkins to execute the job, retrieve the latest source files, and deploy the selected artifact to the NFS server using the Publish Over SSH plugin.
+
+The project provided hands-on experience with CI automation, Linux system administration, AWS infrastructure, GitHub integration, SSH-based file transfers, and NFS storage. It also involved troubleshooting real-world configuration, connectivity, plugin, and file-permission issues to achieve a successful deployment.
+
+**The final result:** A working CI workflow that automatically transfers the selected repository file to the NFS server following a successful Jenkins build.
 
 To set up the continuous integration server, an AWS EC2 instance was launched with the following configuration:
 
@@ -13,7 +22,7 @@ To set up the continuous integration server, an AWS EC2 instance was launched wi
 
 <img width="554" height="249" alt="image" src="https://github.com/user-attachments/assets/02a411d0-6be0-4b09-9aef-d13bcafd561f" />
 
-Next step I installed JDK  
+### Installing Java JDK
 
 
 <img width="420" height="401" alt="image" src="https://github.com/user-attachments/assets/5e4a1b98-ef45-4890-a09e-d3b06d3b5a67" />
@@ -28,7 +37,7 @@ Next step I installed JDK
 ### Step 2: Accessing the EC2 Instance via SSH
 
 Connected to the running Jenkins EC2 server via SSH using PowerShell:
-ssh -i "C:\Users\lenovo\Downloads\jenkins.pem" ubuntu@13.63.175.50
+ssh -i 
 
 <img width="554" height="401" alt="image" src="https://github.com/user-attachments/assets/97112128-7a31-49a9-a44d-ee4441abe576" />
 
@@ -60,8 +69,8 @@ When wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt
 sudo rm -f /etc/apt/keyrings/jenkins-keyring.asc
 
 sudo mkdir -p /etc/apt/keyrings
-C
-url -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo gpg --dearmor -o /etc/apt/keyrings/jenkins.gpg
+
+curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo gpg --dearmor -o /etc/apt/keyrings/jenkins.gpg
 
 echo "deb [signed-by=/etc/apt/keyrings/jenkins.gpg] https://pkg.jenkins.io/debian-stable binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list
 
@@ -83,7 +92,7 @@ deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc] https://pkg.jenkins.io/deb
 
 <img width="554" height="166" alt="image" src="https://github.com/user-attachments/assets/1bbd28bd-6aaa-413d-9f80-931d0bb3fc61" />
 
-I used sudo sysyemctl status jenkins to check if Jenkins is active 
+I used sudo systemctl status jenkins to check if Jenkins is active 
 
 <img width="553" height="336" alt="image" src="https://github.com/user-attachments/assets/ab28844b-724d-4495-9f52-51aafa27c51a" />
 
@@ -106,7 +115,7 @@ I created first user admin
 
 <img width="554" height="334" alt="image" src="https://github.com/user-attachments/assets/3e2869fc-9c69-494d-b61a-f48924cfe35a" />
 
-Finally Jenkins was ready
+### Jenkins Installation Completed
 
 <img width="337" height="362" alt="image" src="https://github.com/user-attachments/assets/4c423009-cbb5-4e3d-820b-ec0ecdcf95ad" />
 
