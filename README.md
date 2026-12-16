@@ -10,7 +10,7 @@ The project provided hands-on experience with CI automation, Linux system admini
 
 **The final result:** A working CI workflow that automatically transfers the selected repository file to the NFS server following a successful Jenkins build.
 
-To set up the continuous integration server, an AWS EC2 instance was launched with the following configuration:
+To set up the continuous integration server, an AWS EC2 instance was launched with the following configuration: 
 
 1. The Jenkins server was deployed on an Ubuntu EC2 instance, while the NFS server was configured on an Amazon Linux EC2 instance.
 2. Security Group Configuration: Opened port `8080` for Jenkins web UI access alongside SSH (`22`) for administrative access.
