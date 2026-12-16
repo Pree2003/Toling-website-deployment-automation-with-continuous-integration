@@ -124,7 +124,8 @@ I created freestyle project
 
 <img width="553" height="223" alt="image" src="https://github.com/user-attachments/assets/d4dea78c-37a9-402a-859d-8f9ddab9dfb1" />
 
-<img width="554" height="219" alt="image" src="https://github.com/user-attachments/assets/3da37897-2ef1-44c3-9161-5ed0c35c14b0" />
+<img width="505" height="165" alt="image" src="https://github.com/user-attachments/assets/54a890cc-cdfe-43b2-9afc-dec6ba0bfb42" />
+
 
 Web console of #2 & #3 
 
