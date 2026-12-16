@@ -126,7 +126,7 @@ I created freestyle project
 
 <img width="554" height="219" alt="image" src="https://github.com/user-attachments/assets/3da37897-2ef1-44c3-9161-5ed0c35c14b0" />
 
-Web console of #2 & #3
+Web console of #2 & #3 
 
 <img width="554" height="212" alt="image" src="https://github.com/user-attachments/assets/b9b95756-3397-4fb6-8c21-838042f454c9" />
 
