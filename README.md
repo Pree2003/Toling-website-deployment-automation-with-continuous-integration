@@ -50,7 +50,7 @@ sudo apt update
 
 ### Step 4: Installing OpenJDK
 
-Jenkins requires Java to run. Installed the headless Java Development Kit (JDK) package:
+I then installed the Java Development Kit (JDK) to provide the Java runtime environment required by Jenkins:
 sudo apt install -y default-jdk-headless 
 
 <img width="554" height="39" alt="image" src="https://github.com/user-attachments/assets/2c529a2e-37ab-4437-a959-7c94299b5d7f" />
