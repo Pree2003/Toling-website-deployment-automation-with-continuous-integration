@@ -89,7 +89,7 @@ I used sudo sysyemctl status jenkins to check if Jenkins is active
 
 Unlocking Jenkins required me to access password so I used the command: sudo cat /var/lib/jenkins/secrets/initialAdminPassword and it returned 
 
-369bc179662249d7ac07428c2a843cd2
+[REDACTED - Jenkins initial administrator password]
 
 <img width="554" height="333" alt="image" src="https://github.com/user-attachments/assets/7e147f0c-b71c-49a2-981e-c999f852d701" />
 
