@@ -12,7 +12,7 @@ The project provided hands-on experience with CI automation, Linux system admini
 
 To set up the continuous integration server, an AWS EC2 instance was launched with the following configuration:
 
-1. EC2 Provisioning: Spun up an Ubuntu/Amazon Linux instance dedicated to running Jenkins.
+1. The Jenkins server was deployed on an Ubuntu EC2 instance, while the NFS server was configured on an Amazon Linux EC2 instance.
 2. Security Group Configuration: Opened port `8080` for Jenkins web UI access alongside SSH (`22`) for administrative access.
 3. Status Verification: Confirmed that the instance passed health checks and is in a `Running` state.
 
