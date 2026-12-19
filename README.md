@@ -1,4 +1,4 @@
-# Toling Website Deployment Automation with Continuous Integration
+# Tooling Website Deployment Automation with Continuous Integration
 
 ## Project Overview
 
